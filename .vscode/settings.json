@@ -1,0 +1,79 @@
+// .vscode\settings.json
+
+{
+    "editor.suggest.snippetsPreventQuickSuggestions": false, // Permite sugestões rápidas mesmo com snippets ativos
+    "editor.quickSuggestions": {
+        "other": true,      // Sugestões automáticas no código
+        "comments": false,  // Desativa sugestões em comentários
+        "strings": true     // Ativa sugestões dentro de strings
+    },
+    "editor.inlineSuggest.enabled": true, // Sugestões inline (ex: Copilot)
+    "editor.tabSize": 4, // Tamanho da tabulação em espaços
+    "editor.insertSpaces": true, // Usa espaços ao invés de tabs
+    "editor.detectIndentation": true, // detecta indentação automaticamente
+    "editor.formatOnSave": true, // Formata o código ao salvar
+    "editor.fontSize": 14, // Tamanho da fonte no editor
+    "editor.defaultFormatter": "ms-python.black-formatter", // Usa Black como formatador padrão (Python)
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "always" // Organiza imports automaticamente ao salvar
+    },
+    "files.autoSave": "afterDelay", // Salva arquivos automaticamente após inatividade
+    "files.trimTrailingWhitespace": true, // Remove espaços no fim das linhas
+    "files.insertFinalNewline": true, // Adiciona linha em branco no fim do arquivo
+    "files.exclude": {
+        "**/__pycache__": true, // Oculta __pycache__ no explorador
+        "**/*.pyc": true,       // Oculta arquivos .pyc
+        "**/*.pyo": true        // Oculta arquivos .pyo
+    },
+    "search.exclude": {
+        "**/__pycache__": true, // Ignora __pycache__ nas buscas
+        "**/*.pyc": true        // Ignora .pyc nas buscas
+    },
+    "workbench.startupEditor": "none", // Não abre editor ao iniciar o VS Code
+    "window.zoomLevel": 0, // Zoom padrão da interface
+    "explorer.compactFolders": false, // Mostra todas pastas (não agrupa)
+    "explorer.confirmDragAndDrop": false, // Não pede confirmação ao arrastar arquivos
+    "breadcrumbs.enabled": true, // Ativa trilha de navegação (breadcrumbs)
+    "workbench.editor.enablePreview": true, // Usa aba única (preview) ao abrir arquivos
+    "workbench.editor.restoreViewState": false, // Sempre abre arquivos do topo (ignora última posição do cursor)
+    "workbench.colorTheme": "OM Theme (Default Dracula Italic)", // Tema de cores do editor
+    "workbench.iconTheme": "material-icon-theme", // Tema de ícones do explorador
+    "terminal.integrated.fontSize": 13, // Tamanho da fonte no terminal integrado
+    "python.defaultInterpreterPath": "python", // Caminho padrão do interpretador Python
+    "python.formatting.provider": "black", // Usa Black para formatar Python
+    "python.linting.enabled": true, // Ativa linting para Python
+    "python.linting.flake8Enabled": true, // Usa Flake8 como linter
+    "python.linting.pylintEnabled": false, // Desativa Pylint
+    "python.analysis.autoSearchPaths": true, // Auto detecta paths de bibliotecas
+    "python.analysis.useLibraryCodeForTypes": true, // Usa código das libs para inferir tipos
+    "python.analysis.diagnosticMode": "workspace", // Analisa todo o workspace (não só arquivos abertos)
+    "python.envFile": "${workspaceFolder}/.env", // Usa variáveis do arquivo .env
+    "python.testing.unittestEnabled": false, // Desativa unittest
+    "python.testing.pytestEnabled": true, // Ativa pytest
+    "python.testing.pytestArgs": [
+        "tests" // Diretório onde estão os testes
+    ],
+    "code-runner.runInTerminal": true, // Executa código no terminal integrado
+    "code-runner.clearPreviousOutput": true, // Limpa saída anterior ao rodar o código
+    "code-runner.saveFileBeforeRun": true, // Salva o arquivo antes de executar
+    "code-runner.ignoreSelection": true, // Ignora seleção de código, roda o arquivo todo
+    "code-runner.executorMap": {
+        "python": "cls && .venv\\Scripts\\python -u" // Comando para executar scripts Python no terminal
+    },
+    "security.workspace.trust.enabled": true, // Habilita sistema de confiança de workspaces
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Formatador HTML padrão
+    },
+    "[css]": {
+        "editor.defaultFormatter": "vscode.css-language-features" // Formatador CSS padrão
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Formatador JS padrão (Prettier)
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode" // Formatador JSON padrão (Prettier)
+    },
+    "cSpell.enabled": false, // Desativa verificação ortográfica (spell checker)
+    "ruff.lint.ignore": ["F401", "E402", "F821", "F841", "F811", "E711", "E712", "F541"] // ocultar ou ignorar essa regra (F401) para imports não utilizados
+
+}

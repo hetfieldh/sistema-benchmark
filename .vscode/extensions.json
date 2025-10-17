@@ -1,0 +1,21 @@
+// .vscode\extensions.json
+
+{
+    "recommendations": [
+        "ms-python.python",                      // Suporte principal ao Python
+        "ms-python.black-formatter",             // Formatador Black
+        "esbenp.prettier-vscode",                // Formatador Prettier (JS, JSON, etc.)
+        "PKief.material-icon-theme",             // Tema de ícones
+        "will-stone.OM-theme",                   // Tema Dracula Italic
+        "ms-toolsai.jupyter",                    // Suporte a Jupyter Notebooks
+        "njpwerner.autodocstring",               // Geração automática de docstrings
+        "streetsidesoftware.code-spell-checker", // Verificador ortográfico
+
+        // Extensões opcionais:
+        "kokororin.vscode-pytest",               // Integração visual com pytest
+        "charliermarsh.ruff",                    // Linter ultrarrápido compatível com flake8
+        "randomfractalsinc.vscode-data-table",   // Visualizador de dados em tabela (CSV, JSON)
+        "VisualStudioExptTeam.vscodeintellicode",// Sugestões de código com IA
+        "donjayamanne.python-environment-manager"// Gerenciador visual de ambientes Python
+    ]
+}

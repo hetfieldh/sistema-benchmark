@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Sistema de Benchmarking{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
+    <header class="bg-white shadow-md sticky top-0 z-10">
+      <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <div class="text-2xl font-bold text-gray-700">
+            <a href="{{ url_for('main.index') }}">Benchmarking System</a>
+          </div>
+          <ul class="flex items-center space-x-6">
+            <li>
+              <a
+                href="{{ url_for('main.index') }}"
+                class="text-gray-600 hover:text-blue-600 transition-colors"
+                >Carregar Dados</a
+              >
+            </li>
+            <li>
+              <a
+                href="{{ url_for('main.view_data') }}"
+                class="text-gray-600 hover:text-blue-600 transition-colors"
+                >Visualizar Dados</a
+              >
+            </li>
+            <li>
+              <a
+                href="{{ url_for('main.relatorio') }}"
+                class="text-gray-600 hover:text-blue-600 transition-colors"
+                >Relatório</a
+              >
+            </li>
+            <li>
+              <a
+                href="{{ url_for('formula.manage_formulas') }}"
+                class="text-gray-600 hover:text-blue-600 font-semibold"
+                >Fórmulas</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="flex-grow container mx-auto p-4 md:p-6">
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="bg-white mt-12 py-6 px-4 shadow-inner">
+      <div class="container mx-auto text-center text-gray-500">
+        <p>&copy; 2025 Sistema de Benchmarking.</p>
+      </div>
+    </footer>
+  </body>
+</html>
